@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Etsy Shop Review Exporter</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 40px auto; padding: 0 20px 60px;
+         font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: #1f2937; background: #fff; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  .meta { color: #6b7280; font-size: 14px; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  li { margin: 6px 0; }
+  a { color: #2563eb; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f1419; color: #e5e7eb; }
+    .meta { color: #9ca3af; }
+    code { background: #1f2937; }
+    a { color: #60a5fa; }
+  }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="meta">Etsy Shop Review Exporter (Chrome extension) · Effective December 30, 2026</p>
+
+<p>This policy explains what the <strong>Etsy Shop Review Exporter</strong> browser extension (the “Extension”) does with information. The short version: the Extension works in your browser, your review data never leaves your device, and we do not run any server that collects it.</p>
+
+<h2>1. Who we are</h2>
+<p>The Extension is published by an independent developer (“we”, “us”). It is not affiliated with, endorsed by, or sponsored by Etsy, Inc. or Gumroad, Inc. You can reach us at <a href="mailto:qiongmou06@gmail.com">qiongmou06@gmail.com</a>.</p>
+
+<h2>2. Data the Extension reads</h2>
+<ul>
+  <li><strong>Etsy review pages you open.</strong> When you are on a public Etsy shop reviews page (<code>www.etsy.com/shop/…/reviews</code>) and start an export, the Extension reads the reviews shown on that page: star rating, review date, reviewer display name (masked by default), review text, listing title and URL, buyer photos, seller reply if present, and the review ID.</li>
+  <li><strong>This data is processed and stored only in your browser.</strong> It is never uploaded to us or to any third party. Export files (CSV / JSON) are generated locally and saved to your device through your browser’s normal download flow.</li>
+</ul>
+
+<h2>3. Settings, progress and license key</h2>
+<ul>
+  <li><strong>Settings and collection progress</strong> (for example, the last collected page and already-collected rows so you can resume an interrupted export) are saved locally using <code>chrome.storage.local</code>. They stay on your device and are not synced to a cloud account.</li>
+  <li><strong>License key.</strong> If you buy the Pro license, you enter the license key in the Extension. To confirm the purchase, the Extension sends the key and the product ID to Gumroad’s license verification API at <code>https://api.gumroad.com/v2/licenses/verify</code>. The key and the verification result are then stored locally on your device. Gumroad’s handling of that request is governed by <a href="https://gumroad.com/privacy" rel="noopener">Gumroad’s privacy policy</a>. We do not receive or store your license key or your payment details on any server of our own; payments are processed by Gumroad.</li>
+</ul>
+
+<h2>4. What we do not do</h2>
+<ul>
+  <li>We do not collect or transmit the reviews you export, your browsing history, or any personal information about you.</li>
+  <li>We do not use analytics, tracking pixels, advertising, or crash reporting.</li>
+  <li>We do not sell, rent, or share data with third parties.</li>
+  <li>The Extension does not require an account and does not log in to Etsy.</li>
+  <li>The Extension does not bypass verification challenges: if Etsy shows a captcha or verification page, it stops and keeps what was already collected.</li>
+</ul>
+
+<h2>5. Permissions and why they are needed</h2>
+<ul>
+  <li><strong>sidePanel</strong> — shows the Extension’s control panel next to the Etsy page.</li>
+  <li><strong>storage, unlimitedStorage</strong> — saves your settings, license state, and resumable export progress locally.</li>
+  <li><strong>Host permission for <code>https://www.etsy.com/*</code></strong> — reads the public shop review pages you open and navigates between their pages during an export.</li>
+  <li><strong>Host permission for <code>https://api.gumroad.com/*</code></strong> — verifies your Pro license key with Gumroad.</li>
+</ul>
+
+<h2>6. Data retention and deletion</h2>
+<p>Because all data stays on your device, you control it: you can clear collected data in the Extension, remove the Extension, or clear the Extension’s site data in Chrome. Uninstalling the Extension deletes its locally stored settings, progress, and license information. We hold no server-side copy to delete.</p>
+
+<h2>7. Children</h2>
+<p>The Extension is a productivity tool intended for Etsy sellers, researchers, and developers. It is not directed to children under 13.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>If the Extension’s data practices change, we will update this page and change the effective date above. Material changes will be reflected in the Extension’s Chrome Web Store listing before the new version is released.</p>
+
+<h2>9. Contact</h2>
+<p>Questions about this policy or the Extension: <a href="mailto:qiongmou06@gmail.com">qiongmou06@gmail.com</a>.</p>
+</body>
+</html>
